@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://craterblacksmithhold.github.io/fortnite-doomsday-faction-tracker/sitemap.xml
